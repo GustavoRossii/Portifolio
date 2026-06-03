@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gustavo Rossi Silva — Desenvolvedor Web & Análise de Dados</title>
+  <meta name="description" content="Currículo de Gustavo Rossi Silva, estudante de Ciências da Computação, desenvolvedor web e entusiasta de análise de dados em Curitiba-PR." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navegação -->
+  <header class="nav" id="topo">
+    <div class="container nav__inner">
+      <a href="#topo" class="nav__brand">GR<span>.</span></a>
+      <nav class="nav__links" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#formacao">Formação</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="CV-Gustavo-Rossi-Silva.pdf" class="btn btn--small" download>Baixar CV</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="hero__hello">Olá, eu sou</p>
+          <h1 class="hero__name">Gustavo Rossi Silva</h1>
+          <p class="hero__role">
+            <span class="accent">Desenvolvedor Web</span> &amp; entusiasta de <span class="accent">Análise de Dados</span>
+          </p>
+          <p class="hero__desc">
+            Estudante de Ciências da Computação em Curitiba-PR. Construo sites e painéis
+            para clientes reais e gosto de transformar dados em decisões.
+          </p>
+          <div class="hero__cta">
+            <a href="#projetos" class="btn">Ver projetos</a>
+            <a href="#contato" class="btn btn--ghost">Entrar em contato</a>
+          </div>
+          <div class="hero__social">
+            <a href="https://github.com/gustavorossii" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+            <a href="https://www.linkedin.com/in/gustavo-rossi-279859296/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+            <a href="mailto:gustavorossiemp@gmail.com" aria-label="E-mail">E-mail</a>
+          </div>
+        </div>
+        <div class="hero__photo reveal">
+          <div class="photo-frame">
+            <!-- Substitua por sua foto: salve como img/foto.jpg -->
+            <img src="img/foto.jpeg" alt="Foto de Gustavo Rossi Silva" onerror="this.style.display='none';this.parentElement.classList.add('photo-frame--empty')" />
+            <span class="photo-frame__placeholder">Sua foto aqui<br /><small>img/foto.jpeg</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">01.</span> Sobre mim</h2>
+        <div class="about">
+          <div class="about__text reveal">
+            <p>
+              Sou estudante de <strong>Ciências da Computação</strong> na Universidade Positivo
+              (conclusão prevista para dezembro de 2026), com foco em
+              <strong>desenvolvimento web</strong> e <strong>análise de dados</strong>.
+            </p>
+            <p>
+              Como freelancer já entreguei projetos para clientes reais: de uma loja de
+              e-commerce a uma landing page e um sistema em desenvolvimento. Gosto de escrever
+              código limpo, aprender rápido e resolver problemas de ponta a ponta.
+            </p>
+            <p>
+              Estou em busca da minha primeira oportunidade em uma empresa para aplicar e
+              expandir o que sei, contribuindo com dedicação e vontade de crescer.
+            </p>
+          </div>
+          <ul class="about__facts reveal">
+            <li>Curitiba, PR</li>
+            <li>Cursando Ciências da Computação</li>
+            <li>Aberto a oportunidades</li>
+            <li>Inglês intermediário</li>
+            <li>CNH B</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">02.</span> Projetos</h2>
+        <div class="projects">
+
+          <article class="card reveal">
+            <div class="card__top">
+              <span class="card__tag">Freelancer · E-commerce</span>
+              <div class="card__links">
+                <a href="#" target="_blank" rel="noopener" title="Ver site">↗</a>
+              </div>
+            </div>
+            <h3 class="card__title">Loja de Artigos de Boxe</h3>
+            <p class="card__desc">
+              Loja virtual completa para uma loja de artigos de luta, com catálogo de produtos,
+              carrinho e área de avaliações. Projeto de e-commerce do início ao fim.
+            </p>
+            <ul class="card__stack">
+              <li>Next.js</li>
+              <li>Prisma</li>
+              <li>JavaScript</li>
+              <li>CSS</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__top">
+              <span class="card__tag">Freelancer · Landing Page</span>
+              <div class="card__links">
+                <a href="#" target="_blank" rel="noopener" title="Ver site">↗</a>
+              </div>
+            </div>
+            <h3 class="card__title">Landing Page para Advogado</h3>
+            <p class="card__desc">
+              Página de divulgação profissional para um advogado, com foco em apresentação dos
+              serviços, credibilidade e captação de clientes via contato direto.
+            </p>
+            <ul class="card__stack">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__top">
+              <span class="card__tag">Freelancer · Em desenvolvimento</span>
+              <div class="card__links">
+                <a href="#" target="_blank" rel="noopener" title="Ver site">↗</a>
+              </div>
+            </div>
+            <h3 class="card__title">Plataforma de Venda de Gado Online</h3>
+            <p class="card__desc">
+              Site para divulgação e venda de gado online, conectando produtores e compradores.
+              Projeto em desenvolvimento, com anúncios de animais e contato entre as partes.
+            </p>
+            <ul class="card__stack">
+              <li>Web</li>
+              <li>JavaScript</li>
+              <li>Banco de dados</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="section">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">03.</span> Habilidades</h2>
+        <div class="skills">
+          <div class="skills__group reveal">
+            <h3>Linguagens</h3>
+            <ul class="chips">
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </div>
+          <div class="skills__group reveal">
+            <h3>Áreas &amp; Ferramentas</h3>
+            <ul class="chips">
+              <li>Desenvolvimento Web</li>
+              <li>Análise de Dados</li>
+              <li>Android Studio</li>
+              <li>Git</li>
+              <li>Microsoft Office</li>
+            </ul>
+          </div>
+          <div class="skills__group reveal">
+            <h3>Competências</h3>
+            <ul class="chips chips--soft">
+              <li>Trabalho em equipe</li>
+              <li>Boa comunicação</li>
+              <li>Facilidade para aprender</li>
+              <li>Adaptabilidade</li>
+            </ul>
+          </div>
+          <div class="skills__group reveal">
+            <h3>Idiomas</h3>
+            <ul class="chips chips--soft">
+              <li>Português: nativo</li>
+              <li>Inglês: intermediário</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formação -->
+    <section id="formacao" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">04.</span> Formação &amp; Cursos</h2>
+        <div class="timeline">
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <span class="timeline__date">Fev 2023 a Dez 2026</span>
+            <h3>Bacharelado em Ciências da Computação</h3>
+            <p>Universidade Positivo · Curitiba/PR · <em>Cursando</em></p>
+          </div>
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <span class="timeline__date">Curso</span>
+            <h3>Desenvolvimento Web — Dev em Dobro</h3>
+            <p>Front-end e fundamentos de desenvolvimento web.</p>
+          </div>
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <span class="timeline__date">Curso</span>
+            <h3>Desenvolvimento de Aplicativos Android</h3>
+            <p>Curso básico de criação de apps com Android Studio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section section--contact">
+      <div class="container reveal">
+        <h2 class="section__title section__title--center"><span class="section__num">05.</span> Contato</h2>
+        <p class="contact__lead">
+          Tem uma vaga ou projeto em mente? Vou adorar conversar. Respondo rápido!
+        </p>
+        <div class="contact__grid">
+          <a href="mailto:gustavorossiemp@gmail.com" class="contact__card">
+            <span class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+            <span class="contact__label">E-mail</span>
+            <span class="contact__value">gustavorossiemp@gmail.com</span>
+          </a>
+          <a href="https://wa.me/5518996150058" target="_blank" rel="noopener" class="contact__card">
+            <span class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+            <span class="contact__label">Telefone / WhatsApp</span>
+            <span class="contact__value">(18) 99615-0058</span>
+          </a>
+          <a href="https://www.linkedin.com/in/gustavo-rossi-279859296/" target="_blank" rel="noopener" class="contact__card">
+            <span class="contact__icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a1.94 1.94 0 1 1-3.88 0 1.94 1.94 0 0 1 3.88 0zM3.4 8.4h3.1V21H3.4zM9.1 8.4h2.97v1.72h.04c.41-.78 1.42-1.6 2.93-1.6 3.13 0 3.71 2.06 3.71 4.74V21h-3.1v-5.6c0-1.34-.02-3.06-1.86-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9.1z"/></svg></span>
+            <span class="contact__label">LinkedIn</span>
+            <span class="contact__value">/in/gustavo-rossi-279859296</span>
+          </a>
+          <a href="https://github.com/gustavorossii" target="_blank" rel="noopener" class="contact__card">
+            <span class="contact__icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 8.84 21.5c.5.09.68-.22.68-.48l-.01-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85l-.01 2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></span>
+            <span class="contact__label">GitHub</span>
+            <span class="contact__value">/gustavorossii</span>
+          </a>
+        </div>
+        <a href="CV-Gustavo-Rossi-Silva.pdf" class="btn btn--big" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="btn__icon"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg> Baixar meu currículo (PDF)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Gustavo Rossi Silva · Curitiba, PR · 2026</p>
+      <a href="#topo" class="footer__top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

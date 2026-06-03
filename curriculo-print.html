@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Currículo — Gustavo Rossi Silva</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: #222;
+      font-size: 10.5pt;
+      line-height: 1.5;
+      background: #fff;
+    }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 66mm 1fr;
+    }
+
+    /* Coluna lateral */
+    .side {
+      background: #0f1b2d;
+      color: #dce4f0;
+      padding: 26px 22px;
+    }
+    .side h1 {
+      color: #fff;
+      font-size: 19pt;
+      line-height: 1.15;
+      letter-spacing: -0.5px;
+      margin-bottom: 4px;
+    }
+    .side .role {
+      color: #4fd1c5;
+      font-size: 10pt;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+    .side .photo {
+      width: 100%;
+      aspect-ratio: 1 / 1.15;
+      border-radius: 10px;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 2px solid #2a3a55;
+      background: #1b2740;
+    }
+    .side .block { margin-bottom: 20px; }
+    .side .block h2 {
+      font-size: 9.5pt;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #4fd1c5;
+      border-bottom: 1px solid #2a3a55;
+      padding-bottom: 5px;
+      margin-bottom: 9px;
+    }
+    .side .item { margin-bottom: 7px; font-size: 9.5pt; }
+    .side .item .lbl { color: #8b9bb5; display: block; font-size: 8pt; }
+    .side a { color: #dce4f0; text-decoration: none; word-break: break-all; }
+    .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+    .tags span {
+      background: #1b2740;
+      border: 1px solid #2a3a55;
+      color: #cfe;
+      font-size: 8.5pt;
+      padding: 2px 8px;
+      border-radius: 20px;
+    }
+    .side ul { list-style: none; }
+    .side ul li { font-size: 9.5pt; padding: 2px 0 2px 12px; position: relative; }
+    .side ul li::before { content: '▸'; color: #4fd1c5; position: absolute; left: 0; }
+
+    /* Coluna principal */
+    .main { padding: 28px 26px; }
+    .main section { margin-bottom: 22px; }
+    .main h2 {
+      font-size: 12pt;
+      color: #0f1b2d;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      border-bottom: 2px solid #4fd1c5;
+      padding-bottom: 5px;
+      margin-bottom: 12px;
+    }
+    .summary { color: #444; font-size: 10pt; }
+    .entry { margin-bottom: 14px; }
+    .entry .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .entry h3 { font-size: 10.5pt; color: #16233a; }
+    .entry .when { font-size: 8.5pt; color: #7a8aa3; white-space: nowrap; }
+    .entry .org { font-size: 9pt; color: #4a90a4; font-weight: 600; margin-bottom: 3px; }
+    .entry p { font-size: 9.5pt; color: #444; }
+    .entry .stack { font-size: 8.5pt; color: #7a8aa3; margin-top: 2px; font-style: italic; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- Lateral -->
+    <aside class="side">
+      <img src="img/foto.jpg" alt="Foto" class="photo"
+           onerror="this.style.display='none'" />
+      <h1>Gustavo Rossi Silva</h1>
+      <p class="role">Desenvolvedor Web &amp; Análise de Dados</p>
+
+      <div class="block">
+        <h2>Contato</h2>
+        <div class="item"><span class="lbl">Telefone</span>(18) 99615-0058</div>
+        <div class="item"><span class="lbl">E-mail</span>gustavorossiemp@gmail.com</div>
+        <div class="item"><span class="lbl">Local</span>Curitiba, PR</div>
+        <div class="item"><span class="lbl">LinkedIn</span><a href="https://www.linkedin.com/in/gustavo-rossi-279859296/">/in/gustavo-rossi-279859296</a></div>
+        <div class="item"><span class="lbl">GitHub</span><a href="https://github.com/gustavorossii">/gustavorossii</a></div>
+      </div>
+
+      <div class="block">
+        <h2>Linguagens</h2>
+        <div class="tags">
+          <span>Python</span><span>JavaScript</span><span>HTML</span><span>CSS</span>
+        </div>
+      </div>
+
+      <div class="block">
+        <h2>Ferramentas</h2>
+        <div class="tags">
+          <span>Git</span><span>Android Studio</span><span>MS Office</span>
+        </div>
+      </div>
+
+      <div class="block">
+        <h2>Idiomas</h2>
+        <ul>
+          <li>Português: nativo</li>
+          <li>Inglês: intermediário</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h2>Competências</h2>
+        <ul>
+          <li>Trabalho em equipe</li>
+          <li>Boa comunicação</li>
+          <li>Facilidade para aprender</li>
+          <li>Adaptabilidade</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h2>Extra</h2>
+        <ul>
+          <li>CNH B</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Principal -->
+    <main class="main">
+      <section>
+        <h2>Resumo</h2>
+        <p class="summary">
+          Estudante de Ciências da Computação (conclusão em 2026) com foco em
+          desenvolvimento web e análise de dados. Experiência como freelancer
+          entregando projetos para clientes reais: e-commerce, landing page e
+          sistema em desenvolvimento. Busco minha primeira oportunidade para
+          aplicar e expandir meus conhecimentos, contribuindo com dedicação e
+          vontade de aprender.
+        </p>
+      </section>
+
+      <section>
+        <h2>Experiência</h2>
+
+        <div class="entry">
+          <div class="top">
+            <h3>Desenvolvedor Web — Loja de Artigos de Boxe</h3>
+            <span class="when">Freelancer</span>
+          </div>
+          <div class="org">E-commerce</div>
+          <p>Loja virtual completa para uma loja de artigos de luta, com catálogo
+             de produtos, carrinho de compras e área de avaliações.</p>
+          <p class="stack">Next.js · Prisma · JavaScript · CSS</p>
+        </div>
+
+        <div class="entry">
+          <div class="top">
+            <h3>Desenvolvedor — Landing Page para Advogado</h3>
+            <span class="when">Freelancer</span>
+          </div>
+          <div class="org">Landing Page</div>
+          <p>Página de divulgação profissional para um advogado, com apresentação
+             dos serviços e captação de clientes por contato direto.</p>
+          <p class="stack">HTML · CSS · JavaScript</p>
+        </div>
+
+        <div class="entry">
+          <div class="top">
+            <h3>Desenvolvedor — Plataforma de Venda de Gado Online</h3>
+            <span class="when">Em desenvolvimento</span>
+          </div>
+          <div class="org">Marketplace</div>
+          <p>Site para divulgação e venda de gado online, conectando produtores e
+             compradores com anúncios de animais e contato entre as partes.</p>
+          <p class="stack">Web · JavaScript · Banco de dados</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Formação</h2>
+
+        <div class="entry">
+          <div class="top">
+            <h3>Bacharelado em Ciências da Computação</h3>
+            <span class="when">Fev 2023 a Dez 2026</span>
+          </div>
+          <div class="org">Universidade Positivo · Curitiba/PR</div>
+          <p>Cursando.</p>
+        </div>
+
+        <div class="entry">
+          <div class="top">
+            <h3>Desenvolvimento Web — Dev em Dobro</h3>
+            <span class="when">Curso</span>
+          </div>
+          <p>Front-end e fundamentos de desenvolvimento web.</p>
+        </div>
+
+        <div class="entry">
+          <div class="top">
+            <h3>Desenvolvimento de Aplicativos Android</h3>
+            <span class="when">Curso</span>
+          </div>
+          <p>Curso básico de criação de apps com Android Studio.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

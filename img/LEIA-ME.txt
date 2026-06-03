@@ -1,0 +1,5 @@
+Coloque sua foto aqui com o nome:  foto.jpg
+
+- Formato: JPG ou PNG (se usar PNG, renomeie a referência no index.html para img/foto.png)
+- Recomendado: foto de rosto, vertical, pelo menos 600x720 pixels
+- Enquanto não houver foto, o site mostra um espaço reservado "Sua foto aqui".
