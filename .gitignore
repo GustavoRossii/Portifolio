@@ -1,0 +1,7 @@
+# Ferramentas locais de desenvolvimento
+.claude/
+.impeccable/
+
+# Sistema
+Thumbs.db
+.DS_Store

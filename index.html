@@ -3,274 +3,709 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gustavo Rossi Silva — Desenvolvedor Web & Análise de Dados</title>
-  <meta name="description" content="Currículo de Gustavo Rossi Silva, estudante de Ciências da Computação, desenvolvedor web e entusiasta de análise de dados em Curitiba-PR." />
+  <title>Gustavo Rossi Silva · Desenvolvedor Web</title>
+  <meta name="description" content="Portfólio de Gustavo Rossi Silva: desenvolvedor web e entusiasta de análise de dados em Curitiba-PR. Landing pages, sites institucionais, e-commerce e sistemas sob medida." />
+  <meta name="theme-color" content="#08080a" />
+  <meta name="author" content="Gustavo Rossi Silva" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Gustavo Rossi Silva · Desenvolvedor Web" />
+  <meta property="og:description" content="Landing pages, sites institucionais, e-commerce e sistemas sob medida. Projetos reais para clientes reais." />
+  <meta property="og:url" content="https://gustavorossii.github.io/Portifolio/" />
+  <meta property="og:image" content="https://gustavorossii.github.io/Portifolio/img/projetos/sarante-advocacia.jpg" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0a0c'/%3E%3Cpath transform='translate(-27.97 20.9) scale(0.3758)' fill='%23f2f2f3' fill-rule='evenodd' d='M180.0 149.51 C164.05 146.33 149.3 137.17 139.18 124.15 C130.07 112.42 126.08 101.16 125.33 85.0 C124.72 71.78 125.99 64.15 130.95 51.29 C134.72 41.51 144.35 27.55 151.78 21.09 C159.06 14.77 168.23 9.34 175.98 6.78 C182.23 4.71 184.35 4.61 227.5 4.44 C252.25 4.34 274.41 4.48 276.75 4.74 L281.0 5.23 L280.98 16.86 C280.98 23.26 280.62 29.05 280.2 29.71 C279.62 30.63 267.7 31.0 231.46 31.21 L183.5 31.5 L178.06 34.5 C163.53 42.51 153.02 59.13 151.39 76.69 C149.7 94.87 159.34 112.12 175.7 120.17 L182.45 123.5 L222.63 123.79 L262.8 124.08 L263.15 114.79 C263.34 109.68 263.34 102.28 263.15 98.35 L262.79 91.2 L247.35 90.48 C238.86 90.08 229.65 90.05 226.88 90.42 C224.12 90.79 216.26 90.78 209.43 90.4 L197.0 89.71 L197.0 76.85 L197.0 64.0 L243.5 64.0 L290.0 64.0 L290.0 107.5 L290.0 151.0 L238.25 150.91 C200.18 150.84 184.78 150.47 180.0 149.51 Z'/%3E%3C/svg%3E" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Navegação -->
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- Textura e luz de fundo -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+
+  <!-- Barra de progresso -->
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- ============ NAV ============ -->
   <header class="nav" id="topo">
-    <div class="container nav__inner">
-      <a href="#topo" class="nav__brand">GR<span>.</span></a>
+    <div class="shell nav__inner">
+      <a href="#topo" class="brand" aria-label="Início">
+        <span class="brand__mark"><svg viewBox="0 0 745 168" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M89.0 147.96 C81.58 143.04 59.42 128.55 39.78 115.76 L4.05 92.5 L4.03 80.5 L4.01 68.5 L15.64 61.0 C22.04 56.88 36.19 47.65 47.1 40.5 C77.77 20.39 102.24 4.53 103.16 4.17 C103.62 3.98 104.0 10.12 104.0 17.81 L104.0 31.78 L82.31 45.64 C70.38 53.26 54.22 63.55 46.4 68.5 C38.57 73.45 31.15 78.21 29.89 79.09 C27.64 80.65 27.82 80.82 42.55 90.41 C50.77 95.77 63.8 104.18 71.5 109.1 C79.2 114.02 89.43 120.62 94.24 123.77 L102.98 129.5 L102.99 143.25 C103.0 150.81 102.89 156.98 102.75 156.95 C102.61 156.92 96.42 152.87 89.0 147.96 Z M180.0 149.51 C164.05 146.33 149.3 137.17 139.18 124.15 C130.07 112.42 126.08 101.16 125.33 85.0 C124.72 71.78 125.99 64.15 130.95 51.29 C134.72 41.51 144.35 27.55 151.78 21.09 C159.06 14.77 168.23 9.34 175.98 6.78 C182.23 4.71 184.35 4.61 227.5 4.44 C252.25 4.34 274.41 4.48 276.75 4.74 L281.0 5.23 L280.98 16.86 C280.98 23.26 280.62 29.05 280.2 29.71 C279.62 30.63 267.7 31.0 231.46 31.21 L183.5 31.5 L178.06 34.5 C163.53 42.51 153.02 59.13 151.39 76.69 C149.7 94.87 159.34 112.12 175.7 120.17 L182.45 123.5 L222.63 123.79 L262.8 124.08 L263.15 114.79 C263.34 109.68 263.34 102.28 263.15 98.35 L262.79 91.2 L247.35 90.48 C238.86 90.08 229.65 90.05 226.88 90.42 C224.12 90.79 216.26 90.78 209.43 90.4 L197.0 89.71 L197.0 76.85 L197.0 64.0 L243.5 64.0 L290.0 64.0 L290.0 107.5 L290.0 151.0 L238.25 150.91 C200.18 150.84 184.78 150.47 180.0 149.51 Z M351.48 114.75 L302.5 65.5 L355.18 65.0 C406.17 64.52 407.94 64.43 410.58 62.47 C414.91 59.23 417.0 54.33 417.0 47.41 C417.0 40.41 414.74 36.09 409.08 32.27 L405.7 30.0 L360.37 30.0 L315.04 30.0 L306.77 17.75 C302.22 11.01 298.35 5.16 298.17 4.75 C297.98 4.34 322.8 4.0 353.31 4.0 C406.05 4.0 409.1 4.1 415.14 6.0 C431.93 11.3 444.0 28.47 444.0 47.06 C444.0 61.29 440.14 70.8 430.77 79.65 C427.87 82.39 422.8 85.92 419.5 87.51 C413.59 90.34 413.14 90.4 390.0 91.1 C377.07 91.5 366.35 91.86 366.17 91.91 C365.99 91.96 373.64 99.83 383.17 109.4 C392.7 118.96 408.81 135.16 418.96 145.4 L437.43 164.0 L418.94 164.0 L400.45 164.0 L351.48 114.75 Z M450.86 138.03 L459.5 125.07 L478.5 124.88 C488.95 124.78 510.55 124.82 526.5 124.96 C563.74 125.29 576.97 124.49 581.3 121.61 C585.46 118.85 589.0 111.78 589.0 106.25 C589.0 101.58 586.44 95.61 583.17 92.65 C578.38 88.32 575.71 88.09 529.35 88.04 C485.55 88.0 485.14 87.98 478.16 85.62 C458.68 79.03 446.92 58.36 450.96 37.79 C452.84 28.19 456.52 21.69 464.17 14.47 C469.84 9.13 472.08 7.73 477.73 6.02 C484.26 4.04 486.51 3.98 540.65 4.24 L596.79 4.5 L585.83 17.25 L574.86 30.0 L531.08 30.0 C487.32 30.0 487.29 30.0 484.0 32.25 C479.49 35.33 477.0 40.4 477.0 46.48 C477.01 52.44 479.51 57.12 484.24 60.01 C487.36 61.91 489.36 61.99 531.54 62.0 C567.85 62.0 576.61 62.27 581.46 63.53 C604.83 69.62 619.16 91.12 615.07 113.98 C613.33 123.71 609.14 131.61 602.19 138.24 C595.6 144.53 588.89 148.24 581.2 149.88 C577.58 150.64 554.74 151.0 509.06 151.0 L442.21 151.0 L450.86 138.03 Z M641.0 143.23 L641.0 129.45 L653.75 121.49 C660.76 117.11 674.15 108.55 683.5 102.47 C692.85 96.39 704.27 88.97 708.88 86.0 C717.12 80.67 717.22 80.56 715.02 79.04 C713.8 78.19 705.75 72.92 697.15 67.31 C682.3 57.64 676.62 53.97 652.0 38.11 L641.5 31.35 L641.86 17.92 C642.06 10.54 642.36 4.36 642.51 4.19 C642.8 3.87 708.97 47.29 729.78 61.45 L741.06 69.13 L740.78 80.8 L740.5 92.47 L735.0 96.15 C731.98 98.18 712.62 110.72 692.0 124.03 C671.38 137.33 651.46 150.2 647.75 152.62 L641.0 157.02 L641.0 143.23 Z"/></svg></span>
+        <span class="brand__meta">
+          <span class="brand__name">Gustavo Rossi</span>
+          <span class="brand__role">Desenvolvedor Web</span>
+        </span>
+      </a>
+
       <nav class="nav__links" aria-label="Navegação principal">
-        <a href="#sobre">Sobre</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#habilidades">Habilidades</a>
-        <a href="#formacao">Formação</a>
-        <a href="#contato">Contato</a>
+        <a href="#sobre"><span class="nav__idx">01</span> Sobre</a>
+        <a href="#servicos"><span class="nav__idx">02</span> Serviços</a>
+        <a href="#projetos"><span class="nav__idx">03</span> Projetos</a>
+        <a href="#stack"><span class="nav__idx">04</span> Stack</a>
+        <a href="#certificados"><span class="nav__idx">05</span> Certificados</a>
+        <a href="#contato"><span class="nav__idx">06</span> Contato</a>
       </nav>
-      <a href="CV-Gustavo-Rossi-Silva.pdf" class="btn btn--small" download>Baixar CV</a>
+
+      <div class="nav__actions">
+        <a href="CV-Gustavo-Rossi-Silva.pdf" class="btn btn--sm" download>
+          Currículo
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 12 5 5 5-5"/><path d="M5 20h14"/></svg>
+        </a>
+        <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuMobile">
+          <span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main>
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero__inner">
-        <div class="hero__text reveal">
-          <p class="hero__hello">Olá, eu sou</p>
-          <h1 class="hero__name">Gustavo Rossi Silva</h1>
-          <p class="hero__role">
-            <span class="accent">Desenvolvedor Web</span> &amp; entusiasta de <span class="accent">Análise de Dados</span>
-          </p>
-          <p class="hero__desc">
-            Estudante de Ciências da Computação em Curitiba-PR. Construo sites e painéis
-            para clientes reais e gosto de transformar dados em decisões.
-          </p>
-          <div class="hero__cta">
-            <a href="#projetos" class="btn">Ver projetos</a>
-            <a href="#contato" class="btn btn--ghost">Entrar em contato</a>
-          </div>
-          <div class="hero__social">
-            <a href="https://github.com/gustavorossii" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
-            <a href="https://www.linkedin.com/in/gustavo-rossi-279859296/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
-            <a href="mailto:gustavorossiemp@gmail.com" aria-label="E-mail">E-mail</a>
-          </div>
-        </div>
-        <div class="hero__photo reveal">
-          <div class="photo-frame">
-            <!-- Substitua por sua foto: salve como img/foto.jpg -->
-            <img src="img/foto.jpeg" alt="Foto de Gustavo Rossi Silva" onerror="this.style.display='none';this.parentElement.classList.add('photo-frame--empty')" />
-            <span class="photo-frame__placeholder">Sua foto aqui<br /><small>img/foto.jpeg</small></span>
-          </div>
-        </div>
+  <!-- Menu mobile -->
+  <div class="menu" id="menuMobile" hidden>
+    <nav class="menu__inner" aria-label="Navegação mobile">
+      <a href="#sobre"><span>01</span> Sobre</a>
+      <a href="#servicos"><span>02</span> Serviços</a>
+      <a href="#projetos"><span>03</span> Projetos</a>
+      <a href="#stack"><span>04</span> Stack</a>
+      <a href="#certificados"><span>05</span> Certificados</a>
+      <a href="#formacao"><span>06</span> Formação</a>
+      <a href="#contato"><span>07</span> Contato</a>
+      <div class="menu__foot">
+        <a href="https://wa.me/5518996150058" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:gustavorossiemp@gmail.com">E-mail</a>
+        <a href="https://github.com/gustavorossii" target="_blank" rel="noopener">GitHub</a>
       </div>
-    </section>
+    </nav>
+  </div>
 
-    <!-- Sobre -->
-    <section id="sobre" class="section">
-      <div class="container">
-        <h2 class="section__title"><span class="section__num">01.</span> Sobre mim</h2>
-        <div class="about">
-          <div class="about__text reveal">
-            <p>
-              Sou estudante de <strong>Ciências da Computação</strong> na Universidade Positivo
-              (conclusão prevista para dezembro de 2026), com foco em
-              <strong>desenvolvimento web</strong> e <strong>análise de dados</strong>.
-            </p>
-            <p>
-              Como freelancer já entreguei projetos para clientes reais: de uma loja de
-              e-commerce a uma landing page e um sistema em desenvolvimento. Gosto de escrever
-              código limpo, aprender rápido e resolver problemas de ponta a ponta.
-            </p>
-            <p>
-              Estou em busca da minha primeira oportunidade em uma empresa para aplicar e
-              expandir o que sei, contribuindo com dedicação e vontade de crescer.
-            </p>
+  <main id="conteudo">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="shell hero__inner">
+        <div class="hero__text">
+          <p class="status" data-anim="up">
+            <span class="status__dot" aria-hidden="true"></span>
+            Disponível para novos projetos
+            <span class="status__sep" aria-hidden="true"></span>
+            <span class="status__place">Curitiba · PR</span>
+          </p>
+
+          <h1 class="hero__title">
+            <span class="hero__line" data-anim="up" data-delay="1">Gustavo</span>
+            <span class="hero__line" data-anim="up" data-delay="2"><em>Rossi</em> Silva</span>
+          </h1>
+
+          <p class="hero__lead" data-anim="up" data-delay="3">
+            Desenvolvedor web e estudante de Ciências da Computação. Construo
+            <strong>landing pages, sites institucionais e lojas virtuais</strong> que
+            existem de verdade, no ar, com cliente do outro lado.
+          </p>
+
+          <div class="hero__cta" data-anim="up" data-delay="4">
+            <a href="#projetos" class="btn btn--solid">
+              Ver projetos
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="https://wa.me/5518996150058" target="_blank" rel="noopener" class="btn btn--ghost">
+              Falar no WhatsApp
+            </a>
           </div>
-          <ul class="about__facts reveal">
-            <li>Curitiba, PR</li>
-            <li>Cursando Ciências da Computação</li>
-            <li>Aberto a oportunidades</li>
-            <li>Inglês intermediário</li>
-            <li>CNH B</li>
+
+          <ul class="hero__links" data-anim="up" data-delay="5">
+            <li><a href="https://github.com/gustavorossii" target="_blank" rel="noopener">GitHub<span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.linkedin.com/in/gustavo-rossi-279859296/" target="_blank" rel="noopener">LinkedIn<span aria-hidden="true">↗</span></a></li>
+            <li><a href="mailto:gustavorossiemp@gmail.com">E-mail<span aria-hidden="true">↗</span></a></li>
           </ul>
         </div>
+
+        <figure class="portrait" data-anim="fade" data-delay="3">
+          <div class="portrait__plate">
+            <img src="img/foto.jpeg" alt="Retrato de Gustavo Rossi Silva" width="466" height="642" />
+            <span class="portrait__tape" aria-hidden="true"></span>
+          </div>
+          <figcaption class="portrait__cap">
+            <span>Gustavo Rossi Silva</span>
+            <span>Curitiba · PR · BR</span>
+          </figcaption>
+        </figure>
+      </div>
+
+    </section>
+
+    <!-- ============ NÚMEROS ============ -->
+    <section class="stats" aria-label="Números">
+      <div class="shell stats__grid">
+        <div class="stat" data-anim="up">
+          <span class="stat__num">5</span>
+          <span class="stat__label">Projetos para clientes</span>
+        </div>
+        <div class="stat" data-anim="up" data-delay="1">
+          <span class="stat__num">6</span>
+          <span class="stat__label">Certificados emitidos</span>
+        </div>
+        <div class="stat" data-anim="up" data-delay="2">
+          <span class="stat__num">100h+</span>
+          <span class="stat__label">De cursos concluídos</span>
+        </div>
+        <div class="stat" data-anim="up" data-delay="3">
+          <span class="stat__num">2027</span>
+          <span class="stat__label">Formatura em Ciência da Computação</span>
+        </div>
       </div>
     </section>
 
-    <!-- Projetos -->
-    <section id="projetos" class="section section--alt">
-      <div class="container">
-        <h2 class="section__title"><span class="section__num">02.</span> Projetos</h2>
-        <div class="projects">
+    <!-- ============ SOBRE ============ -->
+    <section id="sobre" class="section">
+      <div class="shell">
+        <header class="sec-head" data-anim="up">
+          <span class="sec-head__num">01</span>
+          <h2 class="sec-head__title">Sobre</h2>
+          <span class="sec-head__rule" aria-hidden="true"></span>
+          <span class="sec-head__meta">quem está do outro lado do código</span>
+        </header>
 
-          <article class="card reveal">
-            <div class="card__top">
-              <span class="card__tag">Freelancer · E-commerce</span>
-              <div class="card__links">
-                <a href="#" target="_blank" rel="noopener" title="Ver site">↗</a>
-              </div>
-            </div>
-            <h3 class="card__title">Loja de Artigos de Boxe</h3>
-            <p class="card__desc">
-              Loja virtual completa para uma loja de artigos de luta, com catálogo de produtos,
-              carrinho e área de avaliações. Projeto de e-commerce do início ao fim.
+        <div class="about">
+          <div class="about__text" data-anim="up">
+            <p class="lead">
+              Sou o Gustavo, estudante de <strong>Ciências da Computação</strong> na Universidade
+              Positivo, em Curitiba, com conclusão prevista para dezembro de 2027.
             </p>
-            <ul class="card__stack">
-              <li>Next.js</li>
-              <li>Prisma</li>
-              <li>JavaScript</li>
-              <li>CSS</li>
-            </ul>
+            <p>
+              Trabalho como freelancer desde o começo da faculdade e já entreguei projetos para
+              clientes reais: uma loja virtual completa, sites institucionais, landing pages e uma
+              plataforma que ainda está em desenvolvimento. Um deles está no ar hoje e recebe
+              contato de clientes todos os dias.
+            </p>
+            <p>
+              Gosto da parte que muita gente pula: entender o negócio antes de escrever a primeira
+              linha, deixar a página rápida, legível no celular e fácil de achar no Google. Fora do
+              front-end, estudo <strong>análise de dados</strong> e transformo planilha bruta em
+              decisão.
+            </p>
+            <p>
+              Agora busco minha primeira oportunidade dentro de uma empresa, para aprender com
+              gente mais experiente e devolver isso em trabalho bem feito.
+            </p>
+          </div>
+
+          <aside class="ficha" data-anim="up" data-delay="1">
+            <h3 class="ficha__title">Ficha técnica</h3>
+            <dl>
+              <div><dt>Base</dt><dd>Curitiba · PR</dd></div>
+              <div><dt>Formação</dt><dd>Ciência da Computação · UP</dd></div>
+              <div><dt>Conclusão</dt><dd>Dezembro de 2027</dd></div>
+              <div><dt>Idiomas</dt><dd>Português nativo · Inglês intermediário</dd></div>
+              <div><dt>Modelo</dt><dd>Presencial, híbrido ou remoto</dd></div>
+              <div><dt>Extra</dt><dd>CNH B</dd></div>
+            </dl>
+            <a href="curriculo-print.html" class="ficha__link">
+              Ver currículo em página
+              <span aria-hidden="true">↗</span>
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section id="servicos" class="section section--dark">
+      <div class="shell">
+        <header class="sec-head" data-anim="up">
+          <span class="sec-head__num">02</span>
+          <h2 class="sec-head__title">O que eu faço</h2>
+          <span class="sec-head__rule" aria-hidden="true"></span>
+          <span class="sec-head__meta">do briefing ao site no ar</span>
+        </header>
+
+        <div class="services">
+          <article class="service" data-anim="up">
+            <span class="service__idx">01</span>
+            <h3>Landing pages &amp; sites institucionais</h3>
+            <p>
+              Páginas feitas para converter: mensagem clara, prova social, chamadas para WhatsApp
+              e carregamento rápido. Ideal para advogados, clínicas, academias e prestadores de
+              serviço.
+            </p>
+            <ul class="service__tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>SEO básico</li></ul>
           </article>
 
-          <article class="card reveal">
-            <div class="card__top">
-              <span class="card__tag">Freelancer · Landing Page</span>
-              <div class="card__links">
-                <a href="#" target="_blank" rel="noopener" title="Ver site">↗</a>
-              </div>
-            </div>
-            <h3 class="card__title">Landing Page para Advogado</h3>
-            <p class="card__desc">
-              Página de divulgação profissional para um advogado, com foco em apresentação dos
-              serviços, credibilidade e captação de clientes via contato direto.
+          <article class="service" data-anim="up" data-delay="1">
+            <span class="service__idx">02</span>
+            <h3>Lojas virtuais</h3>
+            <p>
+              E-commerce do catálogo ao carrinho, com painel de produtos, área de avaliações e
+              banco de dados estruturado. Entregue e testado ponta a ponta.
             </p>
-            <ul class="card__stack">
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-            </ul>
+            <ul class="service__tags"><li>Next.js</li><li>Prisma</li><li>Banco de dados</li></ul>
           </article>
 
-          <article class="card reveal">
-            <div class="card__top">
-              <span class="card__tag">Freelancer · Em desenvolvimento</span>
-              <div class="card__links">
-                <a href="#" target="_blank" rel="noopener" title="Ver site">↗</a>
-              </div>
-            </div>
-            <h3 class="card__title">Plataforma de Venda de Gado Online</h3>
-            <p class="card__desc">
-              Site para divulgação e venda de gado online, conectando produtores e compradores.
-              Projeto em desenvolvimento, com anúncios de animais e contato entre as partes.
+          <article class="service" data-anim="up" data-delay="2">
+            <span class="service__idx">03</span>
+            <h3>Sistemas web &amp; dados</h3>
+            <p>
+              Plataformas sob medida para quem tem um processo que ainda vive no papel ou na
+              planilha, e relatórios que transformam esse dado em decisão.
             </p>
-            <ul class="card__stack">
-              <li>Web</li>
-              <li>JavaScript</li>
-              <li>Banco de dados</li>
+            <ul class="service__tags"><li>Python</li><li>JavaScript</li><li>Análise de dados</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS ============ -->
+    <section id="projetos" class="section">
+      <div class="shell">
+        <header class="sec-head" data-anim="up">
+          <span class="sec-head__num">03</span>
+          <h2 class="sec-head__title">Projetos</h2>
+          <span class="sec-head__rule" aria-hidden="true"></span>
+          <span class="sec-head__meta">clientes reais, entregas reais</span>
+        </header>
+
+        <!-- Projeto em destaque -->
+        <article class="feature" data-anim="up">
+          <a class="feature__shot" href="https://saranteadvocacia.com/" target="_blank" rel="noopener" aria-label="Abrir o site Sarante Advocacia">
+            <img src="img/projetos/sarante-advocacia.jpg" alt="Página inicial do site da Sarante Sociedade de Advocacia" width="1280" height="800" loading="lazy" />
+            <span class="feature__browser" aria-hidden="true">
+              <i></i><i></i><i></i>
+              <em>saranteadvocacia.com</em>
+            </span>
+          </a>
+
+          <div class="feature__body">
+            <p class="badge badge--live"><span class="badge__dot" aria-hidden="true"></span> No ar</p>
+            <h3 class="feature__title">Sarante Sociedade de Advocacia</h3>
+            <p class="feature__type">Site institucional · Andradina/SP</p>
+            <p class="feature__desc">
+              Site completo para um escritório de advocacia: oito áreas de atuação, página
+              dedicada ao Direito Aéreo, depoimentos reais do Google, blocos de autoridade do
+              profissional, aviso de cookies em conformidade com a LGPD e chamadas diretas para o
+              WhatsApp em cada seção.
+            </p>
+            <ul class="feature__stack">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsivo</li><li>SEO</li>
             </ul>
+            <div class="feature__actions">
+              <a href="https://saranteadvocacia.com/" target="_blank" rel="noopener" class="btn btn--solid">
+                Visitar site
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+              <span class="feature__note">Assinado no rodapé do cliente</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Demais projetos -->
+        <div class="grid-projects">
+
+          <article class="pcard" data-anim="up">
+            <div class="pcard__cover">
+              <svg viewBox="0 0 320 200" role="img" aria-label="Prévia da landing page de nutrição">
+                <rect x="0" y="0" width="320" height="200" fill="none"/>
+                <g opacity=".13"><circle cx="258" cy="52" r="62" fill="currentColor"/></g>
+                <g opacity=".9" fill="currentColor">
+                  <rect x="28" y="30" width="86" height="7" rx="3.5" opacity=".55"/>
+                  <rect x="28" y="52" width="150" height="13" rx="4"/>
+                  <rect x="28" y="74" width="112" height="13" rx="4"/>
+                  <rect x="28" y="102" width="132" height="5" rx="2.5" opacity=".32"/>
+                  <rect x="28" y="114" width="104" height="5" rx="2.5" opacity=".32"/>
+                  <rect x="28" y="138" width="78" height="22" rx="11" opacity=".85"/>
+                </g>
+                <g opacity=".35" stroke="currentColor" fill="none" stroke-width="2">
+                  <path d="M232 96c0-24 20-44 44-44 0 24-20 44-44 44Z"/>
+                  <path d="M240 104c14-14 26-24 36-30"/>
+                </g>
+              </svg>
+            </div>
+            <div class="pcard__body">
+              <div class="pcard__top">
+                <span class="pcard__tag">Landing page</span>
+                <span class="badge badge--done">Entregue</span>
+              </div>
+              <h3 class="pcard__title">Consultório de Nutrição</h3>
+              <p class="pcard__desc">
+                Landing page para consultório de nutrição, com apresentação da profissional,
+                serviços de acompanhamento, seção de dúvidas frequentes e agendamento direto
+                pelo WhatsApp.
+              </p>
+              <ul class="pcard__stack"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            </div>
+          </article>
+
+          <article class="pcard" data-anim="up" data-delay="1">
+            <div class="pcard__cover">
+              <svg viewBox="0 0 320 200" role="img" aria-label="Prévia do site da Academia NOGUChi">
+                <g opacity=".12" fill="currentColor">
+                  <rect x="196" y="-30" width="26" height="280" transform="rotate(22 196 -30)"/>
+                  <rect x="244" y="-30" width="12" height="280" transform="rotate(22 244 -30)"/>
+                </g>
+                <g fill="currentColor">
+                  <rect x="28" y="30" width="64" height="7" rx="3.5" opacity=".55"/>
+                  <rect x="28" y="52" width="164" height="15" rx="4"/>
+                  <rect x="28" y="76" width="96" height="15" rx="4" opacity=".7"/>
+                  <rect x="28" y="112" width="52" height="46" rx="8" opacity=".22"/>
+                  <rect x="88" y="112" width="52" height="46" rx="8" opacity=".16"/>
+                  <rect x="148" y="112" width="52" height="46" rx="8" opacity=".1"/>
+                </g>
+                <g stroke="currentColor" stroke-width="3" opacity=".45" fill="none">
+                  <path d="M226 148h44"/><circle cx="222" cy="148" r="9"/><circle cx="274" cy="148" r="9"/>
+                </g>
+              </svg>
+            </div>
+            <div class="pcard__body">
+              <div class="pcard__top">
+                <span class="pcard__tag">Site · Academia</span>
+                <span class="badge badge--done">Entregue</span>
+              </div>
+              <h3 class="pcard__title">Academia NOGUChi</h3>
+              <p class="pcard__desc">
+                Site para academia com apresentação das modalidades, planos, estrutura e
+                horários, pensado para transformar visita em matrícula, com contato rápido
+                pelo WhatsApp.
+              </p>
+              <ul class="pcard__stack"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            </div>
+          </article>
+
+          <article class="pcard" data-anim="up" data-delay="2">
+            <div class="pcard__cover">
+              <svg viewBox="0 0 320 200" role="img" aria-label="Prévia da loja de artigos de boxe">
+                <g fill="currentColor">
+                  <rect x="28" y="28" width="72" height="7" rx="3.5" opacity=".5"/>
+                  <rect x="28" y="48" width="120" height="13" rx="4"/>
+                  <rect x="28" y="84" width="58" height="58" rx="8" opacity=".2"/>
+                  <rect x="94" y="84" width="58" height="58" rx="8" opacity=".16"/>
+                  <rect x="160" y="84" width="58" height="58" rx="8" opacity=".12"/>
+                  <rect x="226" y="84" width="58" height="58" rx="8" opacity=".08"/>
+                  <rect x="28" y="150" width="38" height="6" rx="3" opacity=".3"/>
+                  <rect x="94" y="150" width="38" height="6" rx="3" opacity=".24"/>
+                  <rect x="160" y="150" width="38" height="6" rx="3" opacity=".18"/>
+                  <rect x="226" y="150" width="38" height="6" rx="3" opacity=".12"/>
+                </g>
+                <g stroke="currentColor" fill="none" stroke-width="2" opacity=".4">
+                  <path d="M232 30h56M232 42h56M232 54h56"/>
+                  <path d="M232 24v36M288 24v36"/>
+                </g>
+              </svg>
+            </div>
+            <div class="pcard__body">
+              <div class="pcard__top">
+                <span class="pcard__tag">E-commerce</span>
+                <span class="badge badge--done">Entregue</span>
+              </div>
+              <h3 class="pcard__title">Loja de Artigos de Boxe</h3>
+              <p class="pcard__desc">
+                Loja virtual completa para uma loja de artigos de luta: catálogo de produtos,
+                carrinho de compras e área de avaliações, do banco de dados à vitrine.
+              </p>
+              <ul class="pcard__stack"><li>Next.js</li><li>Prisma</li><li>JavaScript</li><li>CSS</li></ul>
+            </div>
+          </article>
+
+          <article class="pcard" data-anim="up" data-delay="3">
+            <div class="pcard__cover">
+              <svg viewBox="0 0 320 200" role="img" aria-label="Prévia da plataforma de venda de gado">
+                <g stroke="currentColor" fill="none" stroke-width="1.5" opacity=".18">
+                  <path d="M-10 150c60-40 110-10 160-40s110-20 180-60"/>
+                  <path d="M-10 172c60-40 110-10 160-40s110-20 180-60"/>
+                  <path d="M-10 194c60-40 110-10 160-40s110-20 180-60"/>
+                </g>
+                <g fill="currentColor">
+                  <rect x="28" y="26" width="88" height="7" rx="3.5" opacity=".5"/>
+                  <rect x="28" y="48" width="140" height="13" rx="4"/>
+                  <rect x="28" y="84" width="264" height="26" rx="6" opacity=".16"/>
+                  <rect x="28" y="118" width="264" height="26" rx="6" opacity=".11"/>
+                  <rect x="36" y="92" width="34" height="10" rx="5" opacity=".5"/>
+                  <rect x="36" y="126" width="34" height="10" rx="5" opacity=".38"/>
+                  <rect x="248" y="92" width="36" height="10" rx="5" opacity=".5"/>
+                  <rect x="248" y="126" width="36" height="10" rx="5" opacity=".38"/>
+                </g>
+              </svg>
+            </div>
+            <div class="pcard__body">
+              <div class="pcard__top">
+                <span class="pcard__tag">Plataforma</span>
+                <span class="badge badge--wip"><span class="badge__dot" aria-hidden="true"></span> Em desenvolvimento</span>
+              </div>
+              <h3 class="pcard__title">Venda de Gado Online</h3>
+              <p class="pcard__desc">
+                Plataforma que conecta produtores e compradores: anúncio dos animais, filtros de
+                busca e contato direto entre as partes. Em construção.
+              </p>
+              <ul class="pcard__stack"><li>JavaScript</li><li>Banco de dados</li><li>Web</li></ul>
+            </div>
           </article>
 
         </div>
       </div>
     </section>
 
-    <!-- Habilidades -->
-    <section id="habilidades" class="section">
-      <div class="container">
-        <h2 class="section__title"><span class="section__num">03.</span> Habilidades</h2>
-        <div class="skills">
-          <div class="skills__group reveal">
-            <h3>Linguagens</h3>
-            <ul class="chips">
-              <li>Python</li>
-              <li>JavaScript</li>
-              <li>HTML</li>
-              <li>CSS</li>
+    <!-- ============ STACK ============ -->
+    <section id="stack" class="section section--dark">
+      <div class="shell">
+        <header class="sec-head" data-anim="up">
+          <span class="sec-head__num">04</span>
+          <h2 class="sec-head__title">Stack &amp; habilidades</h2>
+          <span class="sec-head__rule" aria-hidden="true"></span>
+          <span class="sec-head__meta">ferramentas do dia a dia</span>
+        </header>
+
+        <div class="stack">
+          <div class="stack__col" data-anim="up">
+            <h3 class="stack__label">Linguagens</h3>
+            <ul class="stack__list">
+              <li><span>JavaScript</span><i>front &amp; back</i></li>
+              <li><span>HTML</span><i>semântico</i></li>
+              <li><span>CSS</span><i>layout &amp; motion</i></li>
+              <li><span>Python</span><i>dados &amp; scripts</i></li>
             </ul>
           </div>
-          <div class="skills__group reveal">
-            <h3>Áreas &amp; Ferramentas</h3>
-            <ul class="chips">
-              <li>Desenvolvimento Web</li>
-              <li>Análise de Dados</li>
-              <li>Android Studio</li>
-              <li>Git</li>
-              <li>Microsoft Office</li>
+
+          <div class="stack__col" data-anim="up" data-delay="1">
+            <h3 class="stack__label">Frameworks &amp; dados</h3>
+            <ul class="stack__list">
+              <li><span>Next.js</span><i>e-commerce</i></li>
+              <li><span>Prisma</span><i>ORM</i></li>
+              <li><span>Banco de dados</span><i>modelagem</i></li>
+              <li><span>Análise de dados</span><i>relatórios</i></li>
             </ul>
           </div>
-          <div class="skills__group reveal">
-            <h3>Competências</h3>
-            <ul class="chips chips--soft">
-              <li>Trabalho em equipe</li>
-              <li>Boa comunicação</li>
-              <li>Facilidade para aprender</li>
-              <li>Adaptabilidade</li>
+
+          <div class="stack__col" data-anim="up" data-delay="2">
+            <h3 class="stack__label">Ferramentas</h3>
+            <ul class="stack__list">
+              <li><span>Git</span><i>versionamento</i></li>
+              <li><span>Android Studio</span><i>apps</i></li>
+              <li><span>IA &amp; prompts</span><i>certificado DIO</i></li>
+              <li><span>Microsoft Office</span><i>documentação</i></li>
             </ul>
           </div>
-          <div class="skills__group reveal">
-            <h3>Idiomas</h3>
-            <ul class="chips chips--soft">
-              <li>Português: nativo</li>
-              <li>Inglês: intermediário</li>
+
+          <div class="stack__col" data-anim="up" data-delay="3">
+            <h3 class="stack__label">Como eu trabalho</h3>
+            <ul class="stack__list stack__list--soft">
+              <li><span>Comunicação direta</span></li>
+              <li><span>Trabalho em equipe</span></li>
+              <li><span>Aprendizado rápido</span></li>
+              <li><span>Adaptabilidade</span></li>
             </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Formação -->
-    <section id="formacao" class="section section--alt">
-      <div class="container">
-        <h2 class="section__title"><span class="section__num">04.</span> Formação &amp; Cursos</h2>
-        <div class="timeline">
-          <div class="timeline__item reveal">
-            <div class="timeline__dot"></div>
-            <span class="timeline__date">Fev 2023 a Dez 2026</span>
-            <h3>Bacharelado em Ciências da Computação</h3>
-            <p>Universidade Positivo · Curitiba/PR · <em>Cursando</em></p>
-          </div>
-          <div class="timeline__item reveal">
-            <div class="timeline__dot"></div>
-            <span class="timeline__date">Curso</span>
-            <h3>Desenvolvimento Web — Dev em Dobro</h3>
-            <p>Front-end e fundamentos de desenvolvimento web.</p>
-          </div>
-          <div class="timeline__item reveal">
-            <div class="timeline__dot"></div>
-            <span class="timeline__date">Curso</span>
-            <h3>Desenvolvimento de Aplicativos Android</h3>
-            <p>Curso básico de criação de apps com Android Studio.</p>
-          </div>
+    <!-- ============ CERTIFICADOS ============ -->
+    <section id="certificados" class="section">
+      <div class="shell">
+        <header class="sec-head" data-anim="up">
+          <span class="sec-head__num">05</span>
+          <h2 class="sec-head__title">Certificados</h2>
+          <span class="sec-head__rule" aria-hidden="true"></span>
+          <span class="sec-head__meta">clique para abrir o PDF</span>
+        </header>
+
+        <div class="certs">
+          <a class="cert" href="img/certificados/devquest-frontend.pdf" target="_blank" rel="noopener" data-anim="up">
+            <span class="cert__thumb"><img src="img/certificados/devquest-frontend.jpg" alt="Certificado DevQuest Frontend" width="900" height="656" loading="lazy" /></span>
+            <span class="cert__body">
+              <span class="cert__org">DevQuest · Dev em Dobro</span>
+              <span class="cert__name">Programação Frontend</span>
+              <span class="cert__meta"><i>80h+</i><i>Jan 2026</i><em aria-hidden="true">PDF ↗</em></span>
+            </span>
+          </a>
+
+          <a class="cert" href="img/certificados/devquest-backend.pdf" target="_blank" rel="noopener" data-anim="up" data-delay="1">
+            <span class="cert__thumb"><img src="img/certificados/devquest-backend.jpg" alt="Certificado DevQuest Backend" width="900" height="656" loading="lazy" /></span>
+            <span class="cert__body">
+              <span class="cert__org">DevQuest · Dev em Dobro</span>
+              <span class="cert__name">Programação Backend</span>
+              <span class="cert__meta"><i>20h+</i><i>Jan 2026</i><em aria-hidden="true">PDF ↗</em></span>
+            </span>
+          </a>
+
+          <a class="cert" href="img/certificados/fundamentos-ia-moderna.pdf" target="_blank" rel="noopener" data-anim="up" data-delay="2">
+            <span class="cert__thumb"><img src="img/certificados/fundamentos-ia-moderna.jpg" alt="Certificado Fundamentos da IA Moderna" width="900" height="637" loading="lazy" /></span>
+            <span class="cert__body">
+              <span class="cert__org">DIO</span>
+              <span class="cert__name">Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes</span>
+              <span class="cert__meta"><i>2h</i><i>Ago 2026</i><em aria-hidden="true">PDF ↗</em></span>
+            </span>
+          </a>
+
+          <a class="cert" href="img/certificados/aplicacoes-praticas-ia.pdf" target="_blank" rel="noopener" data-anim="up" data-delay="3">
+            <span class="cert__thumb"><img src="img/certificados/aplicacoes-praticas-ia.jpg" alt="Certificado Aplicações Práticas da Inteligência Artificial" width="900" height="637" loading="lazy" /></span>
+            <span class="cert__body">
+              <span class="cert__org">DIO</span>
+              <span class="cert__name">Aplicações Práticas da Inteligência Artificial</span>
+              <span class="cert__meta"><i>2h</i><i>Ago 2026</i><em aria-hidden="true">PDF ↗</em></span>
+            </span>
+          </a>
+
+          <a class="cert" href="img/certificados/copilotos-desenvolvimento.pdf" target="_blank" rel="noopener" data-anim="up" data-delay="4">
+            <span class="cert__thumb"><img src="img/certificados/copilotos-desenvolvimento.jpg" alt="Certificado Utilizando Copilotos de Desenvolvimento de Software" width="900" height="637" loading="lazy" /></span>
+            <span class="cert__body">
+              <span class="cert__org">DIO</span>
+              <span class="cert__name">Utilizando Copilotos de Desenvolvimento de Software</span>
+              <span class="cert__meta"><i>1h</i><i>Ago 2026</i><em aria-hidden="true">PDF ↗</em></span>
+            </span>
+          </a>
+
+          <a class="cert" href="img/certificados/engenharia-de-prompts.pdf" target="_blank" rel="noopener" data-anim="up" data-delay="5">
+            <span class="cert__thumb"><img src="img/certificados/engenharia-de-prompts.jpg" alt="Certificado Introdução à Engenharia de Prompts" width="900" height="637" loading="lazy" /></span>
+            <span class="cert__body">
+              <span class="cert__org">DIO</span>
+              <span class="cert__name">Introdução à Engenharia de Prompts</span>
+              <span class="cert__meta"><i>1h</i><i>Ago 2026</i><em aria-hidden="true">PDF ↗</em></span>
+            </span>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- Contato -->
+    <!-- ============ FORMAÇÃO ============ -->
+    <section id="formacao" class="section section--dark">
+      <div class="shell">
+        <header class="sec-head" data-anim="up">
+          <span class="sec-head__num">06</span>
+          <h2 class="sec-head__title">Formação</h2>
+          <span class="sec-head__rule" aria-hidden="true"></span>
+          <span class="sec-head__meta">a linha do tempo</span>
+        </header>
+
+        <ol class="timeline">
+          <li class="tl" data-anim="up">
+            <span class="tl__when">Fev 2023 a Dez 2027</span>
+            <div class="tl__body">
+              <h3>Bacharelado em Ciência da Computação</h3>
+              <p>Universidade Positivo · Curitiba/PR</p>
+              <span class="tl__state">Cursando</span>
+            </div>
+          </li>
+          <li class="tl" data-anim="up" data-delay="1">
+            <span class="tl__when">Jan 2026</span>
+            <div class="tl__body">
+              <h3>DevQuest Frontend · Dev em Dobro</h3>
+              <p>Mais de 80 horas de aulas teóricas e práticas de programação front-end.</p>
+              <span class="tl__state tl__state--done">Concluído</span>
+            </div>
+          </li>
+          <li class="tl" data-anim="up" data-delay="2">
+            <span class="tl__when">Jan 2026</span>
+            <div class="tl__body">
+              <h3>DevQuest Backend · Dev em Dobro</h3>
+              <p>Mais de 20 horas de aulas teóricas e práticas de programação back-end.</p>
+              <span class="tl__state tl__state--done">Concluído</span>
+            </div>
+          </li>
+          <li class="tl" data-anim="up" data-delay="3">
+            <span class="tl__when">Ago 2026</span>
+            <div class="tl__body">
+              <h3>Trilha de Inteligência Artificial · DIO</h3>
+              <p>Fundamentos da IA moderna, aplicações práticas, copilotos de desenvolvimento e engenharia de prompts.</p>
+              <span class="tl__state tl__state--done">4 certificados</span>
+            </div>
+          </li>
+          <li class="tl" data-anim="up" data-delay="4">
+            <span class="tl__when">Curso livre</span>
+            <div class="tl__body">
+              <h3>Desenvolvimento de Aplicativos Android</h3>
+              <p>Criação de aplicativos com Android Studio.</p>
+              <span class="tl__state tl__state--done">Concluído</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
     <section id="contato" class="section section--contact">
-      <div class="container reveal">
-        <h2 class="section__title section__title--center"><span class="section__num">05.</span> Contato</h2>
-        <p class="contact__lead">
-          Tem uma vaga ou projeto em mente? Vou adorar conversar. Respondo rápido!
+      <div class="shell">
+        <header class="sec-head" data-anim="up">
+          <span class="sec-head__num">07</span>
+          <h2 class="sec-head__title">Contato</h2>
+          <span class="sec-head__rule" aria-hidden="true"></span>
+          <span class="sec-head__meta">resposta no mesmo dia</span>
+        </header>
+
+        <h3 class="contact__call" data-anim="up">
+          Tem um projeto ou uma vaga<br />
+          <em>em mente?</em>
+        </h3>
+
+        <p class="contact__lead" data-anim="up" data-delay="1">
+          Me chame no WhatsApp ou mande um e-mail. Explico o que dá para fazer, quanto tempo leva
+          e quanto custa, sem enrolação.
         </p>
-        <div class="contact__grid">
-          <a href="mailto:gustavorossiemp@gmail.com" class="contact__card">
-            <span class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
-            <span class="contact__label">E-mail</span>
-            <span class="contact__value">gustavorossiemp@gmail.com</span>
+
+        <ul class="contact__list">
+          <li data-anim="up" data-delay="1">
+            <a href="https://wa.me/5518996150058" target="_blank" rel="noopener">
+              <span class="contact__label">WhatsApp</span>
+              <span class="contact__value">(18) 99615-0058</span>
+              <span class="contact__go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li data-anim="up" data-delay="2">
+            <a href="mailto:gustavorossiemp@gmail.com">
+              <span class="contact__label">E-mail</span>
+              <span class="contact__value">gustavorossiemp@gmail.com</span>
+              <span class="contact__go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li data-anim="up" data-delay="3">
+            <a href="https://www.linkedin.com/in/gustavo-rossi-279859296/" target="_blank" rel="noopener">
+              <span class="contact__label">LinkedIn</span>
+              <span class="contact__value">/in/gustavo-rossi-279859296</span>
+              <span class="contact__go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li data-anim="up" data-delay="4">
+            <a href="https://github.com/gustavorossii" target="_blank" rel="noopener">
+              <span class="contact__label">GitHub</span>
+              <span class="contact__value">/gustavorossii</span>
+              <span class="contact__go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="contact__cta" data-anim="up" data-delay="2">
+          <a href="CV-Gustavo-Rossi-Silva.pdf" class="btn btn--solid btn--lg" download>
+            Baixar currículo (PDF)
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m7 12 5 5 5-5"/><path d="M5 20h14"/></svg>
           </a>
-          <a href="https://wa.me/5518996150058" target="_blank" rel="noopener" class="contact__card">
-            <span class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
-            <span class="contact__label">Telefone / WhatsApp</span>
-            <span class="contact__value">(18) 99615-0058</span>
-          </a>
-          <a href="https://www.linkedin.com/in/gustavo-rossi-279859296/" target="_blank" rel="noopener" class="contact__card">
-            <span class="contact__icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a1.94 1.94 0 1 1-3.88 0 1.94 1.94 0 0 1 3.88 0zM3.4 8.4h3.1V21H3.4zM9.1 8.4h2.97v1.72h.04c.41-.78 1.42-1.6 2.93-1.6 3.13 0 3.71 2.06 3.71 4.74V21h-3.1v-5.6c0-1.34-.02-3.06-1.86-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9.1z"/></svg></span>
-            <span class="contact__label">LinkedIn</span>
-            <span class="contact__value">/in/gustavo-rossi-279859296</span>
-          </a>
-          <a href="https://github.com/gustavorossii" target="_blank" rel="noopener" class="contact__card">
-            <span class="contact__icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 8.84 21.5c.5.09.68-.22.68-.48l-.01-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85l-.01 2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></span>
-            <span class="contact__label">GitHub</span>
-            <span class="contact__value">/gustavorossii</span>
-          </a>
+          <button class="btn btn--ghost btn--lg" id="copyMail" data-mail="gustavorossiemp@gmail.com">
+            Copiar e-mail
+          </button>
         </div>
-        <a href="CV-Gustavo-Rossi-Silva.pdf" class="btn btn--big" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="btn__icon"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg> Baixar meu currículo (PDF)</a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container">
-      <p>Gustavo Rossi Silva · Curitiba, PR · 2026</p>
-      <a href="#topo" class="footer__top">Voltar ao topo ↑</a>
+    <div class="shell footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark"><svg viewBox="0 0 745 168" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M89.0 147.96 C81.58 143.04 59.42 128.55 39.78 115.76 L4.05 92.5 L4.03 80.5 L4.01 68.5 L15.64 61.0 C22.04 56.88 36.19 47.65 47.1 40.5 C77.77 20.39 102.24 4.53 103.16 4.17 C103.62 3.98 104.0 10.12 104.0 17.81 L104.0 31.78 L82.31 45.64 C70.38 53.26 54.22 63.55 46.4 68.5 C38.57 73.45 31.15 78.21 29.89 79.09 C27.64 80.65 27.82 80.82 42.55 90.41 C50.77 95.77 63.8 104.18 71.5 109.1 C79.2 114.02 89.43 120.62 94.24 123.77 L102.98 129.5 L102.99 143.25 C103.0 150.81 102.89 156.98 102.75 156.95 C102.61 156.92 96.42 152.87 89.0 147.96 Z M180.0 149.51 C164.05 146.33 149.3 137.17 139.18 124.15 C130.07 112.42 126.08 101.16 125.33 85.0 C124.72 71.78 125.99 64.15 130.95 51.29 C134.72 41.51 144.35 27.55 151.78 21.09 C159.06 14.77 168.23 9.34 175.98 6.78 C182.23 4.71 184.35 4.61 227.5 4.44 C252.25 4.34 274.41 4.48 276.75 4.74 L281.0 5.23 L280.98 16.86 C280.98 23.26 280.62 29.05 280.2 29.71 C279.62 30.63 267.7 31.0 231.46 31.21 L183.5 31.5 L178.06 34.5 C163.53 42.51 153.02 59.13 151.39 76.69 C149.7 94.87 159.34 112.12 175.7 120.17 L182.45 123.5 L222.63 123.79 L262.8 124.08 L263.15 114.79 C263.34 109.68 263.34 102.28 263.15 98.35 L262.79 91.2 L247.35 90.48 C238.86 90.08 229.65 90.05 226.88 90.42 C224.12 90.79 216.26 90.78 209.43 90.4 L197.0 89.71 L197.0 76.85 L197.0 64.0 L243.5 64.0 L290.0 64.0 L290.0 107.5 L290.0 151.0 L238.25 150.91 C200.18 150.84 184.78 150.47 180.0 149.51 Z M351.48 114.75 L302.5 65.5 L355.18 65.0 C406.17 64.52 407.94 64.43 410.58 62.47 C414.91 59.23 417.0 54.33 417.0 47.41 C417.0 40.41 414.74 36.09 409.08 32.27 L405.7 30.0 L360.37 30.0 L315.04 30.0 L306.77 17.75 C302.22 11.01 298.35 5.16 298.17 4.75 C297.98 4.34 322.8 4.0 353.31 4.0 C406.05 4.0 409.1 4.1 415.14 6.0 C431.93 11.3 444.0 28.47 444.0 47.06 C444.0 61.29 440.14 70.8 430.77 79.65 C427.87 82.39 422.8 85.92 419.5 87.51 C413.59 90.34 413.14 90.4 390.0 91.1 C377.07 91.5 366.35 91.86 366.17 91.91 C365.99 91.96 373.64 99.83 383.17 109.4 C392.7 118.96 408.81 135.16 418.96 145.4 L437.43 164.0 L418.94 164.0 L400.45 164.0 L351.48 114.75 Z M450.86 138.03 L459.5 125.07 L478.5 124.88 C488.95 124.78 510.55 124.82 526.5 124.96 C563.74 125.29 576.97 124.49 581.3 121.61 C585.46 118.85 589.0 111.78 589.0 106.25 C589.0 101.58 586.44 95.61 583.17 92.65 C578.38 88.32 575.71 88.09 529.35 88.04 C485.55 88.0 485.14 87.98 478.16 85.62 C458.68 79.03 446.92 58.36 450.96 37.79 C452.84 28.19 456.52 21.69 464.17 14.47 C469.84 9.13 472.08 7.73 477.73 6.02 C484.26 4.04 486.51 3.98 540.65 4.24 L596.79 4.5 L585.83 17.25 L574.86 30.0 L531.08 30.0 C487.32 30.0 487.29 30.0 484.0 32.25 C479.49 35.33 477.0 40.4 477.0 46.48 C477.01 52.44 479.51 57.12 484.24 60.01 C487.36 61.91 489.36 61.99 531.54 62.0 C567.85 62.0 576.61 62.27 581.46 63.53 C604.83 69.62 619.16 91.12 615.07 113.98 C613.33 123.71 609.14 131.61 602.19 138.24 C595.6 144.53 588.89 148.24 581.2 149.88 C577.58 150.64 554.74 151.0 509.06 151.0 L442.21 151.0 L450.86 138.03 Z M641.0 143.23 L641.0 129.45 L653.75 121.49 C660.76 117.11 674.15 108.55 683.5 102.47 C692.85 96.39 704.27 88.97 708.88 86.0 C717.12 80.67 717.22 80.56 715.02 79.04 C713.8 78.19 705.75 72.92 697.15 67.31 C682.3 57.64 676.62 53.97 652.0 38.11 L641.5 31.35 L641.86 17.92 C642.06 10.54 642.36 4.36 642.51 4.19 C642.8 3.87 708.97 47.29 729.78 61.45 L741.06 69.13 L740.78 80.8 L740.5 92.47 L735.0 96.15 C731.98 98.18 712.62 110.72 692.0 124.03 C671.38 137.33 651.46 150.2 647.75 152.62 L641.0 157.02 L641.0 143.23 Z"/></svg></span>
+        <p>Gustavo Rossi Silva<br /><span>Desenvolvedor Web · Curitiba, PR</span></p>
+      </div>
+      <p class="footer__note">
+        Feito do zero, sem template: HTML, CSS e JavaScript.<br />
+        <span>© <span id="ano">2026</span> · Todos os direitos reservados</span>
+      </p>
+      <a href="#topo" class="footer__top">
+        Voltar ao topo
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V8"/><path d="m7 13 5-5 5 5"/></svg>
+      </a>
     </div>
   </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>

@@ -1,5 +1,38 @@
-Coloque sua foto aqui com o nome:  foto.jpg
+PASTA DE IMAGENS E DOCUMENTOS
+=============================
 
-- Formato: JPG ou PNG (se usar PNG, renomeie a referência no index.html para img/foto.png)
-- Recomendado: foto de rosto, vertical, pelo menos 600x720 pixels
-- Enquanto não houver foto, o site mostra um espaço reservado "Sua foto aqui".
+foto.jpeg
+  Foto usada no site e no curriculo. Para trocar, substitua este arquivo
+  mantendo o nome (formato retrato, ao menos 600x800 pixels).
+
+logo-grs.svg / logo-grs.png
+  Logo GRS: a sigla entre colchetes angulares. O SVG e o desenho vetorizado
+  a partir do PNG original, entao escala sem perder nitidez e herda a cor
+  do texto onde for usado. O PNG (745x168, fundo transparente) serve para
+  onde nao da para usar vetor.
+
+logo-grs-preto.svg / logo-grs-preto.png
+  Mesma marca em preto, para usar sobre fundo claro.
+
+  O mesmo desenho esta embutido no index.html (nav e rodape). No favicon
+  entra so a letra G do logo, dentro de um quadrado escuro, porque a marca
+  inteira e larga demais para ler a 16 pixels.
+
+certificados/
+  Certificados em PDF + a miniatura .jpg de cada um (a miniatura e a
+  primeira pagina do PDF, usada nos cards do site).
+    devquest-frontend       - DevQuest / Dev em Dobro - 80h+ - jan/2026
+    devquest-backend        - DevQuest / Dev em Dobro - 20h+ - jan/2026
+    fundamentos-ia-moderna  - DIO - 2h - ago/2026
+    aplicacoes-praticas-ia  - DIO - 2h - ago/2026
+    copilotos-desenvolvimento - DIO - 1h - ago/2026
+    engenharia-de-prompts   - DIO - 1h - ago/2026
+
+  Para adicionar um certificado novo: coloque o PDF nesta pasta, salve uma
+  imagem da primeira pagina com o mesmo nome (.jpg, ~900px de largura) e
+  copie um bloco <a class="cert"> da secao "Certificados" do index.html.
+
+projetos/
+  Capas dos projetos. sarante-advocacia.jpg e um screenshot do site do
+  cliente (1280x800). Projetos sem link no ar usam desenhos em SVG feitos
+  direto no index.html, entao nao precisam de imagem.
