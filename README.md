@@ -42,8 +42,8 @@ zeradas e "Gráficos de fundo" ligado.
 ## Editando o conteúdo
 
 - **Projetos**: cada card fica na seção `<!-- ============ PROJETOS ============ -->`
-  do `index.html`. O primeiro é o destaque (com screenshot); os outros usam
-  uma capa em SVG desenhada ali mesmo.
+  do `index.html`. Os dois primeiros são destaques, com screenshot do site
+  do cliente; os outros usam uma capa em SVG desenhada ali mesmo.
 - **Certificados**: instruções em `img/LEIA-ME.txt`.
 - **Logo**: `img/logo-grs.svg` (claro) e `img/logo-grs-preto.svg` (para fundo
   claro), com os PNGs ao lado. O mesmo desenho está embutido no `index.html`

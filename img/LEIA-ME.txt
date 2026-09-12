@@ -33,6 +33,9 @@ certificados/
   copie um bloco <a class="cert"> da secao "Certificados" do index.html.
 
 projetos/
-  Capas dos projetos. sarante-advocacia.jpg e um screenshot do site do
-  cliente (1280x800). Projetos sem link no ar usam desenhos em SVG feitos
-  direto no index.html, entao nao precisam de imagem.
+  Capas dos projetos que estao no ar, em screenshot de 1280x800:
+    sarante-advocacia.jpg   - saranteadvocacia.com
+    nutri-na-bernardes.jpg  - nutrinabernardes.com
+  Projetos sem link no ar usam desenhos em SVG feitos direto no index.html,
+  entao nao precisam de imagem. Para capturar um screenshot novo, abra o
+  site em 1440x900, tire a foto e recorte para 16:10.
